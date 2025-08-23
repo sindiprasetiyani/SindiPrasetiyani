@@ -36,6 +36,15 @@ I am an Informatics student at **STIMIK Tunas Bangsa Banjarnegara** with a stron
 
 ---
 
+<p align="left">
+<a href="https://github.com/SindiPrasetiyani">
+  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=SindiPrasetiyani&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
+  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=SindiPrasetiyani&layout=compact&theme=algolia"/>
+</a>
+</p>
+
+---
+
 ## 📫 Connect with Me  
 - 💼 LinkedIn: [Sindi Prasetiyani](https://www.linkedin.com/in/sindi-prasetiyani-842b602a6/)  
 - 📸 Instagram: [@sindi9___](https://instagram.com/sindi9__)  
