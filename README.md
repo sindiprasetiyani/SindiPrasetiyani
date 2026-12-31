@@ -1,6 +1,6 @@
 # 👩‍💻 Sindi Prasetiyani  
 
-**🎨 Graphic Designer | 🖌 UI/UX Designer | 🎬 Video Editor | 🌐 Web Development Enthusiast | 📱 Content Creator | 🎓 Informatics Student at STIMIK Tunas Bangsa**
+**🎨 Graphic Designer | 🖌 UI/UX Designer | 🎬 Video Editor | 🌐 Web Development Enthusiast | 🔗 Data Scientist | 📱 Content Creator | 🎓 Informatics Student at STIMIK Tunas Bangsa**
 
 ---
 
